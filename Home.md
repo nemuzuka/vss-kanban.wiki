@@ -1,4 +1,4 @@
-# Welcome
+# VSS Kanban
 
 「VSS Kanban」は、組織内でのタスクやその進捗状況をひと目で見えるようにする為のツールです。
 

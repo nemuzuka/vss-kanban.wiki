@@ -1,1 +1,0 @@
-[Value Software Service](https://vss.jp.net/)

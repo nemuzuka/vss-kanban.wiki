@@ -23,3 +23,17 @@ http://lean-trenches.com/one-day-in-kanban-land/
 「VSS Kanban」はそんな組織の方のためのかんばんツールです。サーバの準備・設定は自分でする必要がありますが、社内ネットワークだけで使うこともできます(もちろんクラウド上にだって！)。
 
 新しいことに取り組みたいけど、できない環境にいるのはとても不幸です。ぜひ、「VSS Kanban」を使って組織の風通しを良くしてください。私たちが応援します！
+
+
+## Demo Site
+
+<a href="http://vss-kanban.vss.jp.net/" target="_blank">こちらから</a>お試し頂けます。
+
+| ログインID | パスワード |
+|:----------|:----------|
+|kanban@vss.jp.net|abcd1234|
+|trello|more-than-trello|
+|robin|gogo-robin|
+
+**※アプリケーション管理者機能は個別に環境を立ててお試しください**
+
